@@ -1,5 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
-[Competition on make.fun](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+[![make.fun](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca)
+![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/xtractea/sol-paper-1221/rank.svg)
+![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-94dfa8ca/xtractea/sol-paper-1221/reward.svg)
 # Calm Compass — Hourly SOL/USDC Paper Trading
 
 A deterministic paper-trading bot for the `solana-bars-1h` replay
